@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>My Store</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="topbar">
+    <h1>🛍️ My Store</h1>
+    <button onclick="openCart()">🛒 Cart (<span id="cartCount">0</span>)</button>
+  </div>
+
+  <div class="page">
+    <h2>Products</h2>
+    <div id="productList"><p>Loading...</p></div>
+  </div>
+
+  <div id="cartPanel" class="cart-panel hidden">
+    <div class="cart-box">
+      <div class="cart-top">
+        <h2>Your Cart</h2>
+        <button onclick="closeCart()">✕ Close</button>
+      </div>
+      <div id="cartItems"></div>
+      <div id="cartFooter" class="hidden">
+        <hr/>
+        <p class="total-line">Total: <strong id="cartTotal">₹0</strong></p>
+        <button class="order-btn" onclick="placeOrder()">✅ Place Order</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
